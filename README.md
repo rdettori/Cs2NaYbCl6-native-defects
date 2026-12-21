@@ -82,3 +82,16 @@ cm^-3. Transition levels and Fermi levels are measured from the valence band max
 Wavefunctions, charge densities, and potential cube files are not stored here because of their size. The site
 potentials used for the finite-size corrections (`analysis/data/vtot/`) and the orbital maps
 (`analysis/data/orbital_sigma/`) are the compact quantities extracted from them.
+
+## License
+
+Copyright (c) 2026 Riccardo Dettori, Antonio Cappai, Claudio Melis, and Luciano Colombo.
+
+The scripts (the Python files in `analysis/scripts/`, `figures/scripts/`, and `calculations/tools/`) are released under
+the MIT License, see `LICENSE`. The data, the Quantum ESPRESSO inputs, the structures, and the figures are released
+under the Creative Commons Attribution 4.0 International license, see `LICENSE-DATA`. If you use them, please cite the
+paper.
+
+Two items come from other sources and keep their own terms. The table `figures/data/janaf_Cl2.txt` is taken from the
+NIST-JANAF Thermochemical Tables. The starting structures of the competing phases come from the Open Quantum Materials
+Database, as listed in `calculations/competing_phases/energies.txt`.
