@@ -1,0 +1,4 @@
+&INPUTPP
+  prefix = "CNYC", outdir = "./out/", filplot = "sigma_1280.pp",
+  plot_num = 7, kpoint = 1, kband = 1280, lsign = .true.
+/

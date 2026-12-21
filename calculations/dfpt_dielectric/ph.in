@@ -1,0 +1,10 @@
+Gamma phonons, Born charges and electronic dielectric tensor
+&INPUTPH
+  prefix = 'CNYC'
+  outdir = './out/'
+  fildyn = 'CNYC.dynG'
+  tr2_ph = 1.0d-16
+  epsil = .true.
+  trans = .true.
+/
+0.0 0.0 0.0

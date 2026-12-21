@@ -1,0 +1,4 @@
+&PROJWFC
+  prefix = 'CNYC', outdir = './out/', filpdos = 'pdos/CNYC',
+  Emin = -15.0, Emax = 10.0, DeltaE = 0.01, ngauss = 0, degauss = 0.002
+/

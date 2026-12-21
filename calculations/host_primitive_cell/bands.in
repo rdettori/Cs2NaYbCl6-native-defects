@@ -1,0 +1,6 @@
+&BANDS
+  prefix = 'CNYC'
+  outdir = './out/'
+  filband = 'CNYC_bands.dat'
+  lsym = .true.
+/

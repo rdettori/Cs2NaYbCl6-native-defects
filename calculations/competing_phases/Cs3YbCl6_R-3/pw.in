@@ -1,0 +1,49 @@
+&CONTROL
+  calculation = 'vc-relax'
+  prefix = 'Cs3YbCl6_R-3'
+  outdir = './out/'
+  pseudo_dir = '../../Pseudo/'
+  etot_conv_thr = 1.0d-6
+  forc_conv_thr = 1.0d-4
+  nstep = 200
+/
+&SYSTEM
+  ibrav = 0
+  nat = 10
+  ntyp = 3
+  ecutwfc = 70.0
+  ecutrho = 350.0
+  occupations = 'fixed'
+/
+&ELECTRONS
+  conv_thr = 1.0d-10
+  mixing_beta = 0.4
+/
+&IONS
+  ion_dynamics = 'bfgs'
+/
+&CELL
+  cell_dynamics = 'bfgs'
+  press_conv_thr = 0.2
+/
+ATOMIC_SPECIES
+Cl 35.453 Cl.pbe-n-rrkjus_psl.1.0.0.UPF
+Cs 132.905 Cs.pbe-spn-rrkjus_psl.1.0.0.UPF
+Yb 173.054 Yb.pbe-spdn-rrkjus_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+      4.21376497     2.43281834     6.44569091
+     -4.21376497     2.43281834     6.44569091
+      0.00000000    -4.86563667     6.44569091
+ATOMIC_POSITIONS crystal
+Cl 0.804000 0.311000 0.126000
+Cl 0.689000 0.874000 0.196000
+Cl 0.126000 0.804000 0.311000
+Cl 0.874000 0.196000 0.689000
+Cl 0.311000 0.126000 0.804000
+Cl 0.196000 0.689000 0.874000
+Cs 0.232000 0.232000 0.232000
+Cs 0.500000 0.500000 0.500000
+Cs 0.768000 0.768000 0.768000
+Yb 0.000000 0.000000 0.000000
+K_POINTS automatic
+4 4 4 0 0 0

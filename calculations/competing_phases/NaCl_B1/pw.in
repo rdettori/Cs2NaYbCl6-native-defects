@@ -1,0 +1,40 @@
+&CONTROL
+  calculation = 'vc-relax'
+  prefix = 'NaCl_B1'
+  outdir = './out/'
+  pseudo_dir = '../../Pseudo/'
+  etot_conv_thr = 1.0d-6
+  forc_conv_thr = 1.0d-4
+  nstep = 200
+/
+&SYSTEM
+  ibrav = 0
+  nat = 2
+  ntyp = 2
+  ecutwfc = 70.0
+  ecutrho = 350.0
+  occupations = 'fixed'
+/
+&ELECTRONS
+  conv_thr = 1.0d-10
+  mixing_beta = 0.4
+/
+&IONS
+  ion_dynamics = 'bfgs'
+/
+&CELL
+  cell_dynamics = 'bfgs'
+  press_conv_thr = 0.2
+/
+ATOMIC_SPECIES
+Cl 35.453 Cl.pbe-n-rrkjus_psl.1.0.0.UPF
+Na 22.98977 Na.pbe-spn-rrkjus_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+      0.00000000     2.82000000     2.82000000
+      2.82000000     0.00000000     2.82000000
+      2.82000000     2.82000000     0.00000000
+ATOMIC_POSITIONS crystal
+Na 0.00000000 0.00000000 0.00000000
+Cl 0.50000000 0.50000000 0.50000000
+K_POINTS automatic
+8 8 8 0 0 0

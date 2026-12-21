@@ -1,0 +1,506 @@
+[
+ {
+  "dir": "QE_refine/BULK_gamma",
+  "E_Ry": -17238.45042681,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_refine/Cl_i_02",
+  "E_Ry": -17272.92791895,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 321
+ },
+ {
+  "dir": "QE_refine/Cl_on_Yb_site0288",
+  "E_Ry": -17147.88358634,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_refine/Frenkel_Cl_near",
+  "E_Ry": -17238.28653434,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_refine/V_Cl_site0064",
+  "E_Ry": -17203.50072414,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 319
+ },
+ {
+  "dir": "QE_refine/V_Cs_site0000",
+  "E_Ry": -17183.96992203,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 319
+ },
+ {
+  "dir": "QE_refine/V_Na_site0256",
+  "E_Ry": -17141.09445966,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 319
+ },
+ {
+  "dir": "QE_refine/V_Yb_site0288",
+  "E_Ry": -17113.16590112,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 319
+ },
+ {
+  "dir": "QE_refine/Yb_i_00",
+  "E_Ry": -17362.40479809,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 321
+ },
+ {
+  "dir": "QE_refine/Yb_i_02",
+  "E_Ry": -17362.43620371,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 321
+ },
+ {
+  "dir": "QE_charged/BENCH_Cl_on_Cs_site0000",
+  "E_Ry": -17218.58607067,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_charged/Cl_i_00_qm1",
+  "E_Ry": -17272.75607387,
+  "done": true,
+  "q": -1.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 321
+ },
+ {
+  "dir": "QE_charged/Cl_on_Cs_site0000_qm1",
+  "E_Ry": -17218.35093937,
+  "done": true,
+  "q": -1.0,
+  "nspin": 2,
+  "totmag": 1.0,
+  "nat": 320
+ },
+ {
+  "dir": "QE_charged/Cl_on_Cs_site0000_qm2",
+  "E_Ry": -17218.1423635,
+  "done": true,
+  "q": -2.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_charged/V_Yb_site0288_qm3",
+  "E_Ry": -17112.66891851,
+  "done": true,
+  "q": -3.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 319
+ },
+ {
+  "dir": "QE_refine/Cs_on_Na_site0256",
+  "E_Ry": -17195.46859814,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_refine/Cs_on_Yb_site0288",
+  "E_Ry": -17167.56562923,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_refine/Na_on_Yb_site0288",
+  "E_Ry": -17210.55586485,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_refine/Yb_on_Na_site0256",
+  "E_Ry": -17265.48247497,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_charged/BENCH_Na_on_Yb_site0288",
+  "E_Ry": -17210.55567942,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_charged/BENCH_V_Cl_site0064",
+  "E_Ry": -17203.50078368,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 319
+ },
+ {
+  "dir": "QE_charged/Cl_i_02_qm1",
+  "E_Ry": -17272.73208248,
+  "done": true,
+  "q": -1.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 321
+ },
+ {
+  "dir": "QE_charged/Cl_on_Na_site0256_qm2",
+  "E_Ry": -17175.13936111,
+  "done": true,
+  "q": -2.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_charged/Na_i_02_qp1",
+  "E_Ry": -17335.8456512,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 321
+ },
+ {
+  "dir": "QE_charged/Na_on_Yb_site0288_qm2",
+  "E_Ry": -17210.2431172,
+  "done": true,
+  "q": -2.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_charged/V_Cl_site0064_qp1",
+  "E_Ry": -17203.97819104,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 319
+ },
+ {
+  "dir": "QE_charged/V_Na_site0256_qm1",
+  "E_Ry": -17140.95317524,
+  "done": true,
+  "q": -1.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 319
+ },
+ {
+  "dir": "QE_charged/Yb_i_V2_qp3",
+  "E_Ry": -17363.79112598,
+  "done": true,
+  "q": 3.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 321
+ },
+ {
+  "dir": "QE_refine/Cl_on_Cs_site0000",
+  "E_Ry": -17218.57515809,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_refine/Cl_on_Na_site0256",
+  "E_Ry": -17175.57844444,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_refine/Frenkel_Na_near",
+  "E_Ry": -17238.35172889,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_refine/Na_i_02",
+  "E_Ry": -17335.31695138,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 321
+ },
+ {
+  "dir": "QE_charged/BENCH_Frenkel_Na_near",
+  "E_Ry": -17238.35177711,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_charged/BENCH_Na_i",
+  "E_Ry": -17335.3168719,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 321
+ },
+ {
+  "dir": "QE_charged/Cl_i_00_spin",
+  "E_Ry": -17272.96494859,
+  "done": true,
+  "q": 0.0,
+  "nspin": 2,
+  "totmag": 1.0,
+  "nat": 321
+ },
+ {
+  "dir": "QE_charged/Cl_i_02_spin",
+  "E_Ry": -17272.9365675,
+  "done": true,
+  "q": 0.0,
+  "nspin": 2,
+  "totmag": 1.0,
+  "nat": 321
+ },
+ {
+  "dir": "QE_charged/Cs_i_02_spin",
+  "E_Ry": -17292.35738128,
+  "done": true,
+  "q": 0.0,
+  "nspin": 2,
+  "totmag": 1.0,
+  "nat": 321
+ },
+ {
+  "dir": "QE_charged/Frenkel_Cl_far_v2",
+  "E_Ry": -17238.28795558,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_charged/Na_i_02_spin",
+  "E_Ry": -17335.31597297,
+  "done": true,
+  "q": 0.0,
+  "nspin": 2,
+  "totmag": 1.0,
+  "nat": 321
+ },
+ {
+  "dir": "QE_charged/V_Cl_site0064_spin",
+  "E_Ry": -17203.51942084,
+  "done": true,
+  "q": 0.0,
+  "nspin": 2,
+  "totmag": 1.0,
+  "nat": 319
+ },
+ {
+  "dir": "QE_charged/V_Cl_site0064_spinrelax",
+  "E_Ry": -17203.51967646,
+  "done": true,
+  "q": 0.0,
+  "nspin": 2,
+  "totmag": 1.0,
+  "nat": 319
+ },
+ {
+  "dir": "QE_charged/V_Cs_site0000_spin",
+  "E_Ry": -17183.96930394,
+  "done": true,
+  "q": 0.0,
+  "nspin": 2,
+  "totmag": 1.0,
+  "nat": 319
+ },
+ {
+  "dir": "QE_charged/V_Na_site0256_spin",
+  "E_Ry": -17141.09394236,
+  "done": true,
+  "q": 0.0,
+  "nspin": 2,
+  "totmag": 1.0,
+  "nat": 319
+ },
+ {
+  "dir": "QE_charged/Yb_i_00_spin",
+  "E_Ry": -17362.41748923,
+  "done": true,
+  "q": 0.0,
+  "nspin": 2,
+  "totmag": 1.0,
+  "nat": 321
+ },
+ {
+  "dir": "QE_charged/Yb_i_02_spin",
+  "E_Ry": -17362.44321735,
+  "done": true,
+  "q": 0.0,
+  "nspin": 2,
+  "totmag": 1.0,
+  "nat": 321
+ },
+ {
+  "dir": "QE_charged/Yb_on_Na_site0256_qp2",
+  "E_Ry": -17266.49383753,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_charged/Cl_i_00_dist",
+  "E_Ry": -17272.97081282,
+  "done": true,
+  "q": 0.0,
+  "nspin": 2,
+  "totmag": 1.0,
+  "nat": 321
+ },
+ {
+  "dir": "QE_charged/Cl_i_00_spinrelax",
+  "E_Ry": -17272.96530009,
+  "done": true,
+  "q": 0.0,
+  "nspin": 2,
+  "totmag": 1.0,
+  "nat": 321
+ },
+ {
+  "dir": "QE_refine/Cl_i_00",
+  "E_Ry": -17272.95210144,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 321
+ },
+ {
+  "dir": "QE_refine/Cs_i_02",
+  "E_Ry": -17292.34946062,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 321
+ },
+ {
+  "dir": "QE_refine/Frenkel_Na_far",
+  "E_Ry": -17238.34270368,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_charged/Cl_on_Yb_site0288_qm4",
+  "E_Ry": -17146.80959358,
+  "done": true,
+  "q": -4.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_charged/Cs_i_02_qp1",
+  "E_Ry": -17292.89213917,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 321
+ },
+ {
+  "dir": "QE_charged/Cs_on_Yb_site0288_qm2",
+  "E_Ry": -17167.22704037,
+  "done": true,
+  "q": -2.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 320
+ },
+ {
+  "dir": "QE_charged/V_Cs_site0000_qm1",
+  "E_Ry": -17183.83173019,
+  "done": true,
+  "q": -1.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 319
+ },
+ {
+  "dir": "QE_charged/Yb_i_02_qp3",
+  "E_Ry": -17363.76189378,
+  "done": true,
+  "q": 0.0,
+  "nspin": 1,
+  "totmag": null,
+  "nat": 321
+ }
+]

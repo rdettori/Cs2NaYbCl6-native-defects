@@ -1,0 +1,60 @@
+folder,atoms,tot_charge,nspin,tot_magnetization,final_energy_Ry,files
+QE_charged/BENCH_Cl_on_Cs_site0000,320,0,1,,-17218.58607067,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_charged/BENCH_Frenkel_Na_near,320,0,1,,-17238.35177711,final_relax.extxyz projwfc.in relax.in
+QE_charged/BENCH_Na_i,321,0,1,,-17335.31687190,final_relax.extxyz projwfc.in relax.in
+QE_charged/BENCH_Na_on_Yb_site0288,320,0,1,,-17210.55567942,final_relax.extxyz projwfc.in relax.in
+QE_charged/BENCH_V_Cl_site0064,319,0,1,,-17203.50078368,final_relax.extxyz projwfc.in relax.in
+QE_charged/Cl_i_00_dist,321,0,2,1,-17272.97081282,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_charged/Cl_i_00_qm1,321,-1.0,1,,-17272.75607387,CNYC_refined.dos final_relax.extxyz pp_vtot.in projwfc.in relax.in
+QE_charged/Cl_i_00_spin,321,0,2,1,-17272.96494859,final_scf.extxyz projwfc.in scf.in
+QE_charged/Cl_i_00_spinrelax,321,0,2,1,-17272.96530009,final_relax.extxyz projwfc.in relax.in
+QE_charged/Cl_i_02_qm1,321,-1.0,1,,-17272.73208248,CNYC_refined.dos final_relax.extxyz pp_vtot.in projwfc.in relax.in
+QE_charged/Cl_i_02_spin,321,0,2,1,-17272.93656750,final_scf.extxyz projwfc.in scf.in
+QE_charged/Cl_on_Cs_site0000_qm1,320,-1.0,2,1,-17218.35093937,final_relax_r1.extxyz final_relax_r2.extxyz pp_vtot.in projwfc.in relax.in relax_r1.in relax_r2.in
+QE_charged/Cl_on_Cs_site0000_qm2,320,-2.0,1,,-17218.14236350,CNYC_refined.dos final_relax_r1.extxyz pp_vtot.in projwfc.in relax.in relax_r1.in
+QE_charged/Cl_on_Na_site0256_qm2,320,-2.0,1,,-17175.13936111,CNYC_refined.dos final_relax.extxyz pp_vtot.in projwfc.in relax.in
+QE_charged/Cl_on_Yb_site0288_qm4,320,-4.0,1,,-17146.80959358,CNYC_refined.dos final_relax_r1.extxyz pp_vtot.in projwfc.in relax.in relax_r1.in
+QE_charged/Cs_i_02_qp1,321,0,1,,-17292.89213917,CNYC_refined.dos final_relax.extxyz pp_vtot.in projwfc.in relax.in
+QE_charged/Cs_i_02_spin,321,0,2,1,-17292.35738128,final_scf.extxyz projwfc.in scf.in
+QE_charged/Cs_on_Yb_site0288_qm2,320,-2.0,1,,-17167.22704037,CNYC_refined.dos final_relax.extxyz pp_vtot.in projwfc.in relax.in
+QE_charged/Frenkel_Cl_far_v2,320,0,1,,-17238.28795558,final_relax.extxyz projwfc.in relax.in
+QE_charged/Na_i_02_qp1,321,0,1,,-17335.84565120,CNYC_refined.dos final_relax.extxyz pp_vtot.in projwfc.in relax.in
+QE_charged/Na_i_02_spin,321,0,2,1,-17335.31597297,final_scf.extxyz projwfc.in scf.in
+QE_charged/Na_on_Yb_site0288_qm2,320,-2.0,1,,-17210.24311720,CNYC_refined.dos final_relax.extxyz pp_vtot.in projwfc.in relax.in
+QE_charged/V_Cl_site0064_qp1,319,0,1,,-17203.97819104,CNYC_refined.dos final_relax.extxyz pp_vtot.in projwfc.in relax.in
+QE_charged/V_Cl_site0064_spin,319,0,2,1,-17203.51942084,final_scf.extxyz projwfc.in scf.in
+QE_charged/V_Cl_site0064_spinrelax,319,0,2,1,-17203.51967646,final_relax.extxyz projwfc.in relax.in
+QE_charged/V_Cs_site0000_qm1,319,-1.0,1,,-17183.83173019,CNYC_refined.dos final_relax.extxyz pp_vtot.in projwfc.in relax.in
+QE_charged/V_Cs_site0000_spin,319,0,2,1,-17183.96930394,final_scf.extxyz projwfc.in scf.in
+QE_charged/V_Na_site0256_qm1,319,-1.0,1,,-17140.95317524,CNYC_refined.dos final_relax.extxyz pp_vtot.in projwfc.in relax.in
+QE_charged/V_Na_site0256_spin,319,0,2,1,-17141.09394236,final_scf.extxyz projwfc.in scf.in
+QE_charged/V_Yb_site0288_qm3,319,-3.0,1,,-17112.66891851,CNYC_refined.dos final_relax.extxyz pp_vtot.in projwfc.in relax.in
+QE_charged/V_Yb_site0288_spin2,319,0,2,3,-17113.17774802,projwfc.in scf.in
+QE_charged/Yb_i_00_qp3,321,0,1,,-17363.67295954,final_relax.extxyz pp_vtot.in projwfc.in relax.in
+QE_charged/Yb_i_00_spin,321,0,2,1,-17362.41748923,final_scf.extxyz projwfc.in scf.in
+QE_charged/Yb_i_02_qp3,321,0,1,,-17363.76189378,CNYC_refined.dos final_relax.extxyz pp_vtot.in projwfc.in relax.in
+QE_charged/Yb_i_02_spin,321,0,2,1,-17362.44321735,final_scf.extxyz projwfc.in scf.in
+QE_charged/Yb_i_V2_qp3,321,3.0,1,,-17363.79112598,CNYC_refined.dos final_relax.extxyz pp_vtot.in projwfc.in relax.in
+QE_charged/Yb_on_Na_site0256_qp2,320,0,1,,-17266.49383753,CNYC_refined.dos final_relax.extxyz pp_vtot.in projwfc.in relax.in
+QE_refine/BULK_gamma,320,0,1,,-17238.45042681,final_scf.extxyz pp_vtot.in projwfc.in scf.in
+QE_refine/Cl_i_00,321,0,1,,-17272.95210144,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_refine/Cl_i_02,321,0,1,,-17272.92791895,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_refine/Cl_on_Cs_site0000,320,0,1,,-17218.57515809,CNYC_refined.dos final_relax_r1.extxyz projwfc.in relax.in relax_r1.in
+QE_refine/Cl_on_Na_site0256,320,0,1,,-17175.57844444,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_refine/Cl_on_Yb_site0288,320,0,1,,-17147.88358634,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_refine/Cs_i_00,321,0,1,,-17292.34771107,final_relax.extxyz projwfc.in relax.in
+QE_refine/Cs_i_02,321,0,1,,-17292.34946062,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_refine/Cs_on_Na_site0256,320,0,1,,-17195.46859814,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_refine/Cs_on_Yb_site0288,320,0,1,,-17167.56562923,CNYC_refined.dos final_relax_r1.extxyz projwfc.in relax.in relax_r1.in
+QE_refine/Frenkel_Cl_near,320,0,1,,-17238.28653434,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_refine/Frenkel_Na_far,320,0,1,,-17238.34270368,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_refine/Frenkel_Na_near,320,0,1,,-17238.35172889,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_refine/Na_i_02,321,0,1,,-17335.31695138,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_refine/Na_on_Yb_site0288,320,0,1,,-17210.55586485,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_refine/V_Cl_site0064,319,0,1,,-17203.50072414,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_refine/V_Cs_site0000,319,0,1,,-17183.96992203,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_refine/V_Na_site0256,319,0,1,,-17141.09445966,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_refine/V_Yb_site0288,319,0,1,,-17113.16590112,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_refine/Yb_i_00,321,0,1,,-17362.40479809,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_refine/Yb_i_02,321,0,1,,-17362.43620371,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in
+QE_refine/Yb_on_Na_site0256,320,0,1,,-17265.48247497,CNYC_refined.dos final_relax.extxyz projwfc.in relax.in

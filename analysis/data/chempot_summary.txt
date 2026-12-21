@@ -1,0 +1,15 @@
+# phase natoms E_final(Ry) volume(A^3) converged source
+Cl2_molecule 2 -69.20212098 22775.6289 yes | Cl2 in 15 A cubic box, d0=1.99 A, Gamma, closed shell
+Cs3Yb2Cl9_R-3c 28 -1449.21875521 6471.8517 yes | OQMD entry 6880 (Cs3Y2Cl9 R-3c, ICSD 37220), Y replaced by Yb
+Cs3YbCl6_P21c 20 -991.58396865 5266.5368 yes | OQMD entry 1989599 (Cs3YCl6 P21/c), Y replaced by Yb
+Cs3YbCl6_R-3 10 -495.78849105 2672.4919 yes | OQMD entry 1369530 (Cs3YCl6 R-3), Y replaced by Yb
+Cs_bcc 1 -54.08513077 786.0291 yes | bcc prototype, a0=6.05 A (exp. low-T)
+CsCl_B1 2 -88.98179273 597.0389 yes | B1 (Fm-3m) polymorph, a0=7.0 A; PBE may favour it over B2
+CsCl_B2 2 -88.97475585 501.2534 yes | B2 (Pm-3m), experimental structure, a0=4.12 A
+Na3YbCl6_P21c 20 -1248.89655297 3404.7472 yes | OQMD entry 11245 (Na3YCl6 P21/c), Y replaced by Yb
+Na3YbCl6_R-3 10 -624.45298714 1819.7656 yes | OQMD entry 688882 (Na3YCl6 R-3), Y replaced by Yb
+Na_bcc 1 -97.01125543 233.9828 yes | bcc prototype, a0=4.23 A
+NaCl_B1 2 -131.88414154 304.7077 yes | B1 (Fm-3m), a0=5.64 A
+NaYbCl4_P2c 12 -721.35373064 2236.4472 yes | OQMD entry 1753068 (NaYCl4 P2/c), Y replaced by Yb
+YbCl3_C2m 8 -457.58740094 1818.0992 yes | OQMD entry 3179 (YCl3 C2/m), Y replaced by Yb
+YbCl3_R-3 8 -457.58742274 1833.8635 yes | OQMD entry 1343465 (YCl3 R-3), Y replaced by Yb
